@@ -33,9 +33,6 @@ jobs:
       matrix:
         config:
           - ipq60x.txt
-          - ipq80x.txt
-          - ipq80x-no-usb.txt
-          - myipq80x.txt
       fail-fast: false
 
     env:
