@@ -33,7 +33,6 @@ jobs:
       matrix:
         config:
           - ipq60x.txt
-          - ipq80x.txt
       fail-fast: false
 
     env:
